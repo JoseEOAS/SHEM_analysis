@@ -11,3 +11,5 @@ Analysis notebooks and figures for SalishSeaCast-SHEM
 ### Evaluation ###
 
 ### Figures ###
+
+### Config files ###
