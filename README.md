@@ -33,11 +33,25 @@ The `.npy` files hold intermediate results used by the notebooks.
 ### Model source ###
 `NEMO/MY_SRC/`: modified NEMO Fortran source files.
 
+License
+=======
+
+This software is governed by the CeCILL license under French law and
+abiding by the rules of distribution of free software.  You can  use,
+modify and/ or redistribute the software under the terms of the CeCILL
+license as circulated by CEA, CNRS and INRIA at the following URL
+"http://www.cecill.info".
+
+
 ## Requirements
 Python with Jupyter, numpy, pandas, xarray, and matplotlib. Some notebooks may need additional packages.
 
 ## Data
 Model output and forcing files are not included. This data can be requested.
+
+## License
+Apache 2.0. See `LICENSE`.
+
 
 ### Acknowledgements ###
 This README was drafted with the help of Claude (Claude Sonnet 5.5, Anthropic, December 2026) and reviewed by the author.
