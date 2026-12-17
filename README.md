@@ -30,7 +30,7 @@ The `.npy` files hold intermediate results used by the notebooks.
 ### Config files ###
 `config_files/`: biology and tracer namelists, output (XIOS) field and file definitions, and example run files.
 
-### Model source ###
+### Model source and License Model Source ###
 `NEMO/MY_SRC/`: modified NEMO Fortran source files.
 
 #### License ####
